@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-03T04:29:31.233Z",
+  "maj": "2026-12-04T05:40:08.124Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "Top 12 | J4 : Cholet signe sa première victoire de la saison",
+      "extrait": "Cette quatrième journée de Top 12 est marquée par le succès de Cholet, son premier de la saison aux dépens d’Aix-en-Provence. Strasbourg s’impose sur le fil face à Flume Ille, à l’instar de Rostrenen…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/top-12-j4-cholet-signe-sa-premiere-victoire-de-la-saison",
+      "source": "FFBad"
+    },
     {
       "titre": "La Fédération engagée sur le 40ème Téléthon",
       "extrait": "La FFBaD est partenaire de l’AFM (Association Française contre les Myopathies) Téléthon depuis plusieurs années. Comme chaque année, de nombreux clubs se mobilisent pour récolter des fonds pour l’asso…",
@@ -12,12 +18,6 @@
       "titre": "Appel à Projet : Féminisation et para-badminton 2027",
       "extrait": "La Fédération Française de Badminton lance un appel à projet afin de promouvoir la pratique du para-badminton féminin dans le cadre de la Journée internationale des droits des femmes, le 8 mars 2027.",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/appel-a-projet-feminisation-et-para-badminton-2027",
-      "source": "FFBad"
-    },
-    {
-      "titre": "Top 12 | J4 : Cholet signe sa première victoire de la saison",
-      "extrait": "Cette quatrième journée de Top 12 est marquée par le succès de Cholet, son premier de la saison aux dépens d’Aix-en-Provence. Strasbourg s’impose sur le fil face à Flume Ille, à l’instar de Rostrenen…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/top-12-j4-cholet-signe-sa-premiere-victoire-de-la-saison",
       "source": "FFBad"
     },
     {
@@ -33,9 +33,9 @@
       "source": "FFBad"
     },
     {
-      "titre": "Tombola du 40ème Téléthon",
-      "extrait": "Tentez de gagner un t-shirt dédicacé par Delphine DELRUE (joueuse de l’équipe de France et championne du monde en double mixte en 2026) à l’occasion de la Grande Tombola du 40ᵉ Téléthon, partenaire so…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/tombola-du-40eme-telethon",
+      "titre": "Résultats des étapes du circuit para-bad",
+      "extrait": "Le circuit para-badminton de la Fédération Française de Badminton a débuté au cours de ce mois de novembre. Les 8 et 22 novembre ont respectivement eu lieu les deux premières étapes du circuit à Cosne…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/resultats-des-etapes-du-circuit-para-bad",
       "source": "FFBad"
     }
   ]
