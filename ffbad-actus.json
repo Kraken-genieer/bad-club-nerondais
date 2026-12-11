@@ -1,17 +1,23 @@
 {
-  "maj": "2026-12-10T20:27:22.717Z",
+  "maj": "2026-12-11T21:36:39.851Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "Séminaire EAF",
+      "extrait": "Les 28 et 29 novembre derniers, le siège de la FFBaD a accueilli la 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), organisée par la Commission française des officiels techniques (…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-eaf",
+      "source": "FFBad"
+    },
+    {
+      "titre": "BWF World Tour Finals : Gicquel et Delrue filent en demi-finale !",
+      "extrait": "Victorieux de leur dernier match de poule aux BWF World Tour Finals, Thom GICQUEL et Delphine DELRUE obtiennent leur précieux ticket pour les demi-finales ! Ils y affronteront les danois Mathias CHRIS…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-gicquel-et-delrue-filent-en-demi-finale",
+      "source": "FFBad"
+    },
     {
       "titre": "BWF World Tour Finals : un dernier défi demain pour atteindre les demies",
       "extrait": "Une deuxième journée pleine d'enjeux pour les Bleus aux HSBC BWF World Tour Finals. Christo POPOV a parfaitement relancé sa course à la qualification avec une belle victoire, tandis que Thom GICQUEL/D…",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-un-dernier-defi-demain-pour-atteindre-les-demies",
-      "source": "FFBad"
-    },
-    {
-      "titre": "Circuit Elite : La 3ème étape au programme",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-la-3eme-etape-au-programme",
       "source": "FFBad"
     },
     {
@@ -21,21 +27,15 @@
       "source": "FFBad"
     },
     {
+      "titre": "Circuit Elite : La 3ème étape au programme",
+      "extrait": "",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-la-3eme-etape-au-programme",
+      "source": "FFBad"
+    },
+    {
       "titre": "Moisson de médailles aux World Tour Finals de Racketlon 2026",
       "extrait": "",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/moisson-de-medailles-aux-world-tour-finals-de-racketlon-2026",
-      "source": "FFBad"
-    },
-    {
-      "titre": "BWF World Tour Finals : Entrée réussie pour Gicquel/Delrue, Alex Lanier renversant",
-      "extrait": "Pour leur première journée aux HSBC BWF World Tour Finals, les Français ont eu du fil à retordre. Alex LANIER a signé une victoire au mental face au Danois ANTONSEN, tandis que Thom GICQUEL et Delphin…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-entree-reussie-pour-gicquel-delrue-alex-lanier-renversant",
-      "source": "FFBad"
-    },
-    {
-      "titre": "EMTC27 : la sélection dévoilée",
-      "extrait": "Les Bleus débuteront l’année 2027 avec l’opportunité d’aller glaner un premier titre européen aux Championnats d’Europe par équipes mixtes. Du 6 au 10 janvier 2027, ils seront 13 à porter haut les cou…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/emtc27-la-selection-devoilee",
       "source": "FFBad"
     }
   ]
