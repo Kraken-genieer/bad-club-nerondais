@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-11T21:36:39.851Z",
+  "maj": "2026-12-12T20:18:03.139Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "BWF World Tour Finals : le mixte GICQUEL/DELRUE en finale !",
+      "extrait": "Les Champions du Monde, Thom GICQUEL et Delphine DELRUE, s’offrent une finale aux BWF World Tour Finals ! Vainqueurs des Danois CHRISTIANSEN/BØJE 21/11 17/21 21/11 en demi-finale, ils auront l’occasio…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-le-mixte-gicquel-delrue-en-finale",
+      "source": "FFBad"
+    },
     {
       "titre": "Séminaire EAF",
       "extrait": "Les 28 et 29 novembre derniers, le siège de la FFBaD a accueilli la 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), organisée par la Commission française des officiels techniques (…",
@@ -21,21 +27,15 @@
       "source": "FFBad"
     },
     {
-      "titre": "Circuit Fédéral Vétérans - Etape 3",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-federal-veterans-etape-3",
-      "source": "FFBad"
-    },
-    {
       "titre": "Circuit Elite : La 3ème étape au programme",
       "extrait": "",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-la-3eme-etape-au-programme",
       "source": "FFBad"
     },
     {
-      "titre": "Moisson de médailles aux World Tour Finals de Racketlon 2026",
+      "titre": "Circuit Fédéral Vétérans - Etape 3",
       "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/moisson-de-medailles-aux-world-tour-finals-de-racketlon-2026",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-federal-veterans-etape-3",
       "source": "FFBad"
     }
   ]
