@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-12T20:18:03.139Z",
+  "maj": "2026-12-13T19:38:47.133Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "BWF World Tour Finals : Thom et Delphine en argent",
+      "extrait": "Le mixte français Thom GICQUEL/Delphine DELRUE (n°3) clôture sa brillante année 2026 avec une médaille d’argent aux BWF World Tour Finals. Face aux numéros 1 mondiaux FENG Yan Zhe/HUANG Dong Ping (Chi…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-thom-et-delphine-en-argent",
+      "source": "FFBad"
+    },
     {
       "titre": "BWF World Tour Finals : le mixte GICQUEL/DELRUE en finale !",
       "extrait": "Les Champions du Monde, Thom GICQUEL et Delphine DELRUE, s’offrent une finale aux BWF World Tour Finals ! Vainqueurs des Danois CHRISTIANSEN/BØJE 21/11 17/21 21/11 en demi-finale, ils auront l’occasio…",
@@ -9,15 +15,15 @@
       "source": "FFBad"
     },
     {
-      "titre": "Séminaire EAF",
-      "extrait": "Les 28 et 29 novembre derniers, le siège de la FFBaD a accueilli la 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), organisée par la Commission française des officiels techniques (…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-eaf",
-      "source": "FFBad"
-    },
-    {
       "titre": "BWF World Tour Finals : Gicquel et Delrue filent en demi-finale !",
       "extrait": "Victorieux de leur dernier match de poule aux BWF World Tour Finals, Thom GICQUEL et Delphine DELRUE obtiennent leur précieux ticket pour les demi-finales ! Ils y affronteront les danois Mathias CHRIS…",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-gicquel-et-delrue-filent-en-demi-finale",
+      "source": "FFBad"
+    },
+    {
+      "titre": "Séminaire EAF",
+      "extrait": "Les 28 et 29 novembre derniers, le siège de la FFBaD a accueilli la 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), organisée par la Commission française des officiels techniques (…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-eaf",
       "source": "FFBad"
     },
     {
@@ -30,12 +36,6 @@
       "titre": "Circuit Elite : La 3ème étape au programme",
       "extrait": "",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-la-3eme-etape-au-programme",
-      "source": "FFBad"
-    },
-    {
-      "titre": "Circuit Fédéral Vétérans - Etape 3",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-federal-veterans-etape-3",
       "source": "FFBad"
     }
   ]
