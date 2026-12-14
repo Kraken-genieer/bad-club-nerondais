@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-13T19:38:47.133Z",
+  "maj": "2026-12-14T21:52:54.929Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "Circuit Elite : les classements à l'issue de la troisième étape",
+      "extrait": "",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-les-classements-a-l-issue-de-la-troisieme-etape",
+      "source": "FFBad"
+    },
     {
       "titre": "BWF World Tour Finals : Thom et Delphine en argent",
       "extrait": "Le mixte français Thom GICQUEL/Delphine DELRUE (n°3) clôture sa brillante année 2026 avec une médaille d’argent aux BWF World Tour Finals. Face aux numéros 1 mondiaux FENG Yan Zhe/HUANG Dong Ping (Chi…",
@@ -15,27 +21,21 @@
       "source": "FFBad"
     },
     {
-      "titre": "BWF World Tour Finals : Gicquel et Delrue filent en demi-finale !",
-      "extrait": "Victorieux de leur dernier match de poule aux BWF World Tour Finals, Thom GICQUEL et Delphine DELRUE obtiennent leur précieux ticket pour les demi-finales ! Ils y affronteront les danois Mathias CHRIS…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-gicquel-et-delrue-filent-en-demi-finale",
-      "source": "FFBad"
-    },
-    {
       "titre": "Séminaire EAF",
       "extrait": "Les 28 et 29 novembre derniers, le siège de la FFBaD a accueilli la 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), organisée par la Commission française des officiels techniques (…",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-eaf",
       "source": "FFBad"
     },
     {
-      "titre": "BWF World Tour Finals : un dernier défi demain pour atteindre les demies",
-      "extrait": "Une deuxième journée pleine d'enjeux pour les Bleus aux HSBC BWF World Tour Finals. Christo POPOV a parfaitement relancé sa course à la qualification avec une belle victoire, tandis que Thom GICQUEL/D…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-un-dernier-defi-demain-pour-atteindre-les-demies",
+      "titre": "BWF World Tour Finals : Gicquel et Delrue filent en demi-finale !",
+      "extrait": "Victorieux de leur dernier match de poule aux BWF World Tour Finals, Thom GICQUEL et Delphine DELRUE obtiennent leur précieux ticket pour les demi-finales ! Ils y affronteront les danois Mathias CHRIS…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-gicquel-et-delrue-filent-en-demi-finale",
       "source": "FFBad"
     },
     {
-      "titre": "Circuit Elite : La 3ème étape au programme",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-la-3eme-etape-au-programme",
+      "titre": "BWF World Tour Finals : un dernier défi demain pour atteindre les demies",
+      "extrait": "Une deuxième journée pleine d'enjeux pour les Bleus aux HSBC BWF World Tour Finals. Christo POPOV a parfaitement relancé sa course à la qualification avec une belle victoire, tandis que Thom GICQUEL/D…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/bwf-world-tour-finals-un-dernier-defi-demain-pour-atteindre-les-demies",
       "source": "FFBad"
     }
   ]
