@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-21T12:29:46.839Z",
+  "maj": "2026-12-22T12:20:19.656Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "LOB N°93",
+      "extrait": "",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/lob-n93",
+      "source": "FFBad"
+    },
     {
       "titre": "Top 12 | J5 : Kembs, première historique en Top 12 !",
       "extrait": "Arrivé dans l’élite du badminton tricolore cet été, le club alsacien de Kembs a remporté sa première victoire en Top 12 ce samedi, face à Saint-Bruno, dans une poule dominée par Fos-sur-Mer et Saint-M…",
@@ -9,15 +15,15 @@
       "source": "FFBad"
     },
     {
-      "titre": "Séminaire des évaluateurs : trois figures de l'arbitrage français célébrées",
-      "extrait": "La 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), qui s'est tenue au siège de la Fédération les 28 et 29 novembre derniers, a aussi permis de réunir plusieurs générations d'acteur…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-des-evaluateurs-trois-figures-de-l-arbitrage-francais-celebrees",
-      "source": "FFBad"
-    },
-    {
       "titre": "Formation de Formateur Fédéral Module 2 - Janvier 2027 - Dijon",
       "extrait": "",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/formation-de-formateur-federal-module-2-janvier-2027-dijon",
+      "source": "FFBad"
+    },
+    {
+      "titre": "Séminaire des évaluateurs : trois figures de l'arbitrage français célébrées",
+      "extrait": "La 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), qui s'est tenue au siège de la Fédération les 28 et 29 novembre derniers, a aussi permis de réunir plusieurs générations d'acteur…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-des-evaluateurs-trois-figures-de-l-arbitrage-francais-celebrees",
       "source": "FFBad"
     },
     {
@@ -30,12 +36,6 @@
       "titre": "Résultats de l'étape 3 du Circuit para-bad",
       "extrait": "Les 12&13 décembre, l’Etoile Sportive de Badminton de Buxerolles a organisé la troisième étape du Circuit Para-Badminton de la Fédération Française de Badminton au gymnase Eric Tabarly.",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/resultats-de-l-etape-3-du-circuit-para-bad",
-      "source": "FFBad"
-    },
-    {
-      "titre": "Circuit Elite : les classements à l'issue de la troisième étape",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/circuit-elite-les-classements-a-l-issue-de-la-troisieme-etape",
       "source": "FFBad"
     }
   ]
