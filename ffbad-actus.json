@@ -1,7 +1,13 @@
 {
-  "maj": "2026-12-22T12:20:19.656Z",
+  "maj": "2026-12-23T11:56:05.803Z",
   "source": "https://www.ffbad.org/actualites",
   "articles": [
+    {
+      "titre": "Revivez les exploits des Bleus avec le calendrier Solibad 2027",
+      "extrait": "Le calendrier 2027 de Solibad, créé en partenariat avec la FFBaD, est disponible ! À afficher chez soi ou au bureau, il permettra de revivre, mois après mois, les grands moments du badminton français…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/revivez-les-exploits-des-bleus-avec-le-calendrier-solibad-2027",
+      "source": "FFBad"
+    },
     {
       "titre": "LOB N°93",
       "extrait": "",
@@ -15,27 +21,21 @@
       "source": "FFBad"
     },
     {
-      "titre": "Formation de Formateur Fédéral Module 2 - Janvier 2027 - Dijon",
-      "extrait": "",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/formation-de-formateur-federal-module-2-janvier-2027-dijon",
-      "source": "FFBad"
-    },
-    {
       "titre": "Séminaire des évaluateurs : trois figures de l'arbitrage français célébrées",
       "extrait": "La 2e édition du séminaire des évaluateurs en arbitrage fédéral (EAF), qui s'est tenue au siège de la Fédération les 28 et 29 novembre derniers, a aussi permis de réunir plusieurs générations d'acteur…",
       "lien": "https://www.ffbad.org/actualites/actualites/2026/seminaire-des-evaluateurs-trois-figures-de-l-arbitrage-francais-celebrees",
       "source": "FFBad"
     },
     {
-      "titre": "Top 12 : Le programme de la cinquième journée",
-      "extrait": "La dernière journée de la phase aller des interclubs nationaux se dispute ce samedi aux quatre coins de la France. En Top 12, choc au sommet dans la poule 1 tandis que les deux derniers de la poule 2…",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/top-12-le-programme-de-la-cinquieme-journee",
+      "titre": "Formation de Formateur Fédéral Module 2 - Janvier 2027 - Dijon",
+      "extrait": "",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/formation-de-formateur-federal-module-2-janvier-2027-dijon",
       "source": "FFBad"
     },
     {
-      "titre": "Résultats de l'étape 3 du Circuit para-bad",
-      "extrait": "Les 12&13 décembre, l’Etoile Sportive de Badminton de Buxerolles a organisé la troisième étape du Circuit Para-Badminton de la Fédération Française de Badminton au gymnase Eric Tabarly.",
-      "lien": "https://www.ffbad.org/actualites/actualites/2026/resultats-de-l-etape-3-du-circuit-para-bad",
+      "titre": "Top 12 : Le programme de la cinquième journée",
+      "extrait": "La dernière journée de la phase aller des interclubs nationaux se dispute ce samedi aux quatre coins de la France. En Top 12, choc au sommet dans la poule 1 tandis que les deux derniers de la poule 2…",
+      "lien": "https://www.ffbad.org/actualites/actualites/2026/top-12-le-programme-de-la-cinquieme-journee",
       "source": "FFBad"
     }
   ]
